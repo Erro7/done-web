@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Done XX - 任务完成追踪系统</title>
+    <link rel="stylesheet" href="/src/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/png" href="/public/favicon.png">
+</head>
+
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-check-circle"></i>
+                <h1>Done <span class="highlight">XX</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#features">功能</a></li>
+                <li><a href="#how-it-works">使用方式</a></li>
+                <li><a href="#pricing">定价</a></li>
+                <li><a href="#contact">联系</a></li>
+                <li><a href="#" class="btn-contact">联系客服</a></li>
+
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>完成<span class="highlight">XX</span>，成就更多</h1>
+                <p class="subtitle">智能任务管理系统，帮助您追踪、完成和庆祝每一个成就</p>
+                <p class="description">无论是个人的每日待办事项，团队的项目任务，还是长期的人生目标，Done XX 都能帮助您有条不紊地完成。</p>
+                <div class="cta-buttons">
+
+                    <a href="#features" class="btn-secondary">了解更多 <i class="fas fa-arrow-down"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="dashboard-preview">
+                    <div class="dashboard-header">
+                        <div class="dashboard-title">我的任务面板</div>
+                    </div>
+                    <div class="task-input-area">
+                        <input type="text" id="taskInput" placeholder="添加新任务..." />
+                        <button id="addTaskBtn"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="task-filters">
+                        <button class="filter-btn active" data-filter="all">全部</button>
+                        <button class="filter-btn" data-filter="active">进行中</button>
+                        <button class="filter-btn" data-filter="completed">已完成</button>
+                    </div>
+                    <div class="task-list" id="taskList">
+                        <div class="task-item completed">
+                            <i class="fas fa-check-circle"></i>
+                            <span>完成网站设计初稿</span>
+                            <span class="task-time">今天 10:30</span>
+                        </div>
+                        <div class="task-item in-progress">
+                            <i class="fas fa-spinner"></i>
+                            <span>团队会议准备材料</span>
+                            <span class="task-time">进行中</span>
+                        </div>
+                        <div class="task-item pending">
+                            <i class="far fa-circle"></i>
+                            <span>撰写项目报告</span>
+                            <span class="task-time">明天 14:00</span>
+                        </div>
+                        <div class="task-item pending">
+                            <i class="far fa-circle"></i>
+                            <span>联系客户反馈</span>
+                            <span class="task-time">本周五</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 功能区域 -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">强大功能</h2>
+            <p class="section-subtitle">Done XX 提供了您需要的一切工具来高效管理任务</p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>智能任务管理</h3>
+                    <p>创建、分类和优先排序您的任务。设置截止日期、提醒和重复任务。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>进度追踪</h3>
+                    <p>可视化您的完成进度，通过图表和报告了解您的效率趋势。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>团队协作</h3>
+                    <p>与团队成员共享项目，分配任务，实时跟踪进度更新。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>多平台同步</h3>
+                    <p>在网页、手机和桌面应用之间无缝同步您的任务数据。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3>智能提醒</h3>
+                    <p>永远不会错过重要任务。自定义提醒方式和时间。</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>成就系统</h3>
+                    <p>完成任务获得徽章和奖励，让成就感驱动您的效率。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 使用方式 -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">简单三步，开始使用</h2>
+            <p class="section-subtitle">快速上手，立即提升您的工作效率</p>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>注册账户</h3>
+                    <p>只需邮箱地址即可快速注册，完全免费开始使用。</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>添加任务</h3>
+                    <p>创建您的第一个任务列表，设置优先级和截止日期。</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>开始完成</h3>
+                    <p>追踪您的进度，享受完成任务的成就感！</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 定价区域 -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">选择适合您的方案</h2>
+            <p class="section-subtitle">无论是个人使用还是团队协作，我们都有合适的方案</p>
+
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>免费版</h3>
+                        <div class="price">¥0<span>/月</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 最多50个任务</li>
+                        <li><i class="fas fa-check"></i> 基础任务管理</li>
+                        <li><i class="fas fa-check"></i> 网页版访问</li>
+                        <li><i class="fas fa-times"></i> 团队协作功能</li>
+                        <li><i class="fas fa-times"></i> 高级报告</li>
+                    </ul>
+                    <a href="#" class="btn-pricing">开始使用</a>
+                </div>
+
+                <div class="pricing-card popular">
+                    <div class="popular-badge">最受欢迎</div>
+                    <div class="pricing-header">
+                        <h3>专业版</h3>
+                        <div class="price">¥29<span>/月</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 无限任务数量</li>
+                        <li><i class="fas fa-check"></i> 高级任务管理</li>
+                        <li><i class="fas fa-check"></i> 多平台同步</li>
+                        <li><i class="fas fa-check"></i> 团队协作（最多5人）</li>
+                        <li><i class="fas fa-check"></i> 详细进度报告</li>
+                    </ul>
+                    <a href="#" class="btn-pricing">升级到专业版</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>团队版</h3>
+                        <div class="price">¥99<span>/月</span></div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 无限任务和成员</li>
+                        <li><i class="fas fa-check"></i> 所有高级功能</li>
+                        <li><i class="fas fa-check"></i> 自定义工作流</li>
+                        <li><i class="fas fa-check"></i> 高级安全控制</li>
+                        <li><i class="fas fa-check"></i> 专属客户支持</li>
+                    </ul>
+                    <a href="#" class="btn-pricing">联系销售</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系区域 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2>准备好提升您的工作效率了吗？</h2>
+                <p>立即加入超过10,000名用户，开始更智能地管理您的任务和项目。</p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-check-circle"></i>
+                    <h2>Done <span class="highlight">XX</span></h2>
+                    <p>让每一份努力都有迹可循</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>产品</h4>
+                        <a href="#">功能</a>
+                        <a href="#">定价</a>
+                        <a href="#">下载应用</a>
+                        <a href="#">更新日志</a>
+                    </div>
+
+                    <div class="link-group">
+                        <h4>资源</h4>
+                        <a href="#">帮助中心</a>
+                        <a href="#">博客</a>
+                        <a href="#">教程</a>
+                        <a href="#">API</a>
+                    </div>
+
+                    <div class="link-group">
+                        <h4>公司</h4>
+                        <a href="#">关于我们</a>
+                        <a href="#">职业</a>
+                        <a href="#">联系我们</a>
+                        <a href="#">隐私政策</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2023 Done XX. 保留所有权利。</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/ts/app.ts"></script>
+</body>
+
+</html>
